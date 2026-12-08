@@ -4,11 +4,11 @@
 
 I chose **Claude Opus 5.5**.
 
-Why: TODO (you): one or two sentences on why you picked it for this job.
+Why: TODO (you): I selected Claude Pro (Web version) because it offers advanced reasoning for complex data matching and handling project files without lagging or overloading local system resources.
 
 ## What Rosa would still need to check every Monday
 
-TODO (you): in your own words. For example, what a person must look at before any payment is applied or any customer is contacted.
+TODO (you): Rosa must manually inspect all payments flagged as "needs a person," overpayments, or partial payments against actual bank statements and Policy Section 8. She must also verify customer account details and confirm date accuracy before applying any funds to customer ledgers or sending out follow-up emails
 
 ## Time
 
