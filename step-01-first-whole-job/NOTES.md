@@ -4,11 +4,11 @@
 
 I chose **Claude Opus 5.5**.
 
-Why: TODO (you): I selected Claude Pro (Web version) because it offers advanced reasoning for complex data matching and handling project files without lagging or overloading local system resources.
+Why: I used Opus 5.5 on my Claude Pro plan (web version) because it offers advanced reasoning for complex data matching and handling project files without lagging or overloading local system resources.
 
 ## What Rosa would still need to check every Monday
 
-TODO (you): Rosa must manually inspect all payments flagged as "needs a person," overpayments, or partial payments against actual bank statements and Policy Section 8. She must also verify customer account details and confirm date accuracy before applying any funds to customer ledgers or sending out follow-up emails
+Rosa must manually inspect all payments flagged as "needs a person," overpayments, or partial payments against actual bank statements and Policy Section 8. She must also verify customer account details and confirm date accuracy before applying any funds to customer ledgers or sending out follow-up emails
 
 ## Time
 
@@ -20,7 +20,8 @@ I did the book's [Check yourself](https://agentfactory.panaversity.org/claude-an
 
 | Exam domain | My score | Book sections to re-read (if under 70%) |
 | --- | --- | --- |
-| TODO (you) | | |
+| Overall | 9/10 (90%) | |
+| TODO (you): each exam domain, with the question you missed | | |
 
 ## Practice questions
 
