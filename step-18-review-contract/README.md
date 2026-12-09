@@ -141,98 +141,98 @@ In step-18-review-contract/work/role-contract.md, add the review contract (work/
 
 **1.** A manager receives a worker's sales forecast that looks polished and cites no sources. What is the first warning sign? *Choose one.*
 
-- **A.** It is too long
-- **B.** Claims that cite nothing can't be traced; trace every claim to its source
-- **C.** It uses a table
-- **D.** It was produced overnight
+- **A.** It is longer than the forecasts the team usually receives
+- **B.** It was produced overnight, with no one watching it run
+- **C.** Its tables are neater than the ones in last month's forecast
+- **D.** Its claims cite nothing, so none of them can be traced
 
 **2.** When should the review contract for a delegated report be written? *Choose one.*
 
-- **A.** Before the work is delegated
-- **B.** Never; review by feel
-- **C.** Only if the report looks wrong
-- **D.** After the report arrives
+- **A.** After the report arrives, once the reviewer sees what it covers
+- **B.** Only if the report looks wrong when the reviewer first reads it
+- **C.** Before the work is delegated, as part of the brief
+- **D.** During the work, as the reviewer sees the first sections
 
 **3.** A report's total payroll figure is the one the CFO will act on. Which check fits it? *Choose one.*
 
-- **A.** Recompute it from the source files
-- **B.** Ask the worker to confirm
-- **C.** Trace
-- **D.** Compare its font
+- **A.** Trace it to the payroll file it came from
+- **B.** Recompute it from the source files
+- **C.** Have the worker check it is correct
+- **D.** Compare it with last month's total
 
 **4.** A worker's draft contract summary misreads a clause that only the company's lawyer can interpret. What verdict fits? *Choose one.*
 
-- **A.** Requires revision
-- **B.** Requires human correction: only a person has the judgment or authority
-- **C.** Ready to use
+- **A.** Requires human correction
+- **B.** Requires revision
+- **C.** Ready to use, with a note
 - **D.** Reject and start again
 
 **5.** A worker's report lists 48 customers but the source file has 50. Which check catches this? *Choose one.*
 
-- **A.** Recompute
-- **B.** Trace
-- **C.** Match: every item appears once
-- **D.** Format check
+- **A.** Recompute: the totals add up
+- **B.** Trace: each claim has a source
+- **C.** Compare: each fact matches everywhere
+- **D.** Match: every item appears once
 
 **6.** A report gives a customer's balance as 4,200 in the table and 4,500 in the summary. Which check catches it? *Choose one.*
 
-- **A.** Compare: the same fact is the same everywhere
-- **B.** Spell check
-- **C.** Trace only
-- **D.** Recompute only
+- **A.** Trace: each figure has a source
+- **B.** Recompute: the totals add up
+- **C.** Compare: same fact, same value
+- **D.** Match: every item appears once
 
 **7.** Which TWO belong in a review contract? *Choose two.*
 
-- **A.** The model's training date
-- **B.** What stops the worker and hands to a person
-- **C.** The reviewer's lunch order
-- **D.** What evidence the worker must return
+- **A.** What evidence the worker must return
+- **B.** Which model and effort the worker will use
+- **C.** What stops the worker and hands to a person
+- **D.** How long the worker may take to finish
 
 **8.** A reviewer didn't watch the worker run. How can she still check the work? *Choose one.*
 
-- **A.** She can't
-- **B.** By the output's tone
-- **C.** By asking the worker if it went well
-- **D.** From the record: the inputs, steps and evidence the worker kept
+- **A.** From the record: the inputs, steps and evidence kept
+- **B.** By having the worker review and record how it went
+- **C.** By the output's tone and how confident it sounds
+- **D.** By rerunning the job while she watches this time
 
 **9.** A worker's draft needs a named fix it can make itself, such as adding a missing column. What verdict fits? *Choose one.*
 
-- **A.** Requires revision
-- **B.** Reject
+- **A.** Requires human correction
+- **B.** Requires revision
 - **C.** Ready to use
-- **D.** Requires human correction
+- **D.** Reject
 
 **10.** Why agree review checks before delegating rather than after? *Choose one.*
 
-- **A.** It isn't necessary
-- **B.** Because workers prefer it
-- **C.** So the result is judged against criteria set in advance, not moved to fit what came back
-- **D.** It's faster
+- **A.** So the result is judged on criteria set in advance
+- **B.** Because it is faster than reviewing the work afterwards
+- **C.** So the worker can grade its own result against the checks
+- **D.** Because the checks then don't need a person to run them
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all ten</summary>
 
-**1. B.** A claim that cites nothing is a warning. Length, format and timing aren't. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**1. D.** A claim that cites nothing can't be traced, so trace every claim to its source. Length (A), timing (B) and neatness (C) aren't warnings in themselves. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
-**2. A.** Agree the checks before delegating, so the work is judged against criteria set in advance. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
+**2. C.** Agree the checks before delegating, so the work is judged against criteria set in advance. Setting them after (A, B) or during (D) lets them bend to fit what came back. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
 
-**3. A.** Recompute the number someone acts on. Asking the worker (B) isn't independent. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**3. B.** Recompute the number someone acts on. Tracing (A) shows where it came from but not that the sum is right, having the worker check itself (C) isn't independent, and last month's total (D) isn't the source. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
-**4. B.** When only a person has the fact, judgment or authority, the verdict is requires human correction. Revision (A) is for fixes the worker can make. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**4. A.** When only a person has the fact, judgment or authority, the verdict is requires human correction. Revision (B) is for fixes the worker can make, and the draft is neither ready (C) nor worth discarding (D). *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
-**5. C.** Match makes sure each item appears exactly once. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**5. D.** Match makes sure each item appears exactly once, so a missing customer shows up. The other checks test sums (A), sources (B) and consistency (C). *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
-**6. A.** Compare finds the same fact stated differently. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**6. C.** Compare finds the same fact stated differently in two places. Tracing (A), recomputing (B) and matching (D) could each pass while the table and summary disagree. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
-**7. B, D.** Evidence and stop conditions are part of the contract. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
+**7. A, C.** Evidence and stop conditions are part of the contract. The model (B) and the time allowed (D) belong elsewhere. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
 
-**8. D.** Work you didn't watch is checked from its record. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/)
+**8. A.** Work you didn't watch is checked from its record. The worker's own review (B) and tone (C) aren't evidence, and a rerun (D) checks a different run. *Domain 2: Output Evaluation and Quality Control. Read:* [6.3 Readers and the record](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/work-you-did-not-watch/)
 
-**9. A.** A fix the worker can make is requires revision. *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
+**9. B.** A named fix the worker can make itself is requires revision. Human correction (A) is for what only a person can supply, and the draft isn't ready (C) or worth rejecting (D). *Domain 2: Output Evaluation and Quality Control. Read:* [6.2 Run the four checks](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/good-and-plausible/)
 
-**10. C.** Checks agreed first can't be bent to fit the output. *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
+**10. A.** Checks agreed first can't be bent to fit the output. Speed (B) isn't the point, and the checks still need an independent reviewer (C) and a person (D). *Domain 2: Output Evaluation and Quality Control. Read:* [6.1 Agree the checks before you delegate](https://agentfactory.panaversity.org/managing-ai-workers/the-review-contract/agree-the-checks/)
 
 </details>
 

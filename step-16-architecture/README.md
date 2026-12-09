@@ -146,98 +146,98 @@ Update step-16-architecture/work/role-contract.md to Draft 3: under "What it wor
 
 **1.** A worker answers a customer using a discount rule it "remembered" from a chat last month. The current policy file says otherwise. Which should win? *Choose one.*
 
-- **A.** Memory, because it is more recent in the worker's experience
-- **B.** The governed policy file (the KSoR), because memory is never the final word on a rule
-- **C.** The customer's request
-- **D.** Whichever the model prefers
+- **A.** Memory: it was recorded from a chat a person reviewed last month
+- **B.** Whichever the customer's request matches, to keep them happy
+- **C.** Whichever the model judges more reasonable in context
+- **D.** The governed policy file, the KSoR, which holds approved rules
 
 **2.** A team wants a clear record of where each collections case stands, what was tried, and who approved what. Which layer provides this? *Choose one.*
 
-- **A.** The State System of Record (SSoR): one case file per piece of work
-- **B.** Memory
-- **C.** The channel
-- **D.** The model
+- **A.** Memory, which recalls what was tried on each case
+- **B.** The SSoR, with one case file per piece of work
+- **C.** The channel, where the messages about each case live
+- **D.** The KSoR, which holds the approved collections rules
 
 **3.** A worker should be able to update customer records, but only after checks and with evidence kept. Where is that power governed? *Choose one.*
 
-- **A.** In the chat channel
-- **B.** In memory
-- **C.** In the DSoR: the governed door that checks, acts and keeps evidence
-- **D.** In the prompt
+- **A.** In the DSoR, the door that checks, acts and keeps evidence
+- **B.** In the prompt, with a clear rule to check before changing records
+- **C.** In memory, which recalls each record the worker has changed before
+- **D.** In the KSoR, which holds the rules for when records may change
 
 **4.** An accountant worries that if the AI vendor changes, the firm loses everything. Which design answers this? *Choose one.*
 
-- **A.** Avoid AI entirely
-- **B.** Keep everything in chat history
-- **C.** Rent the model and runtime, but own the knowledge, state and records below them
-- **D.** Use only one vendor forever
+- **A.** Keep each client's work in chat history, which can be exported later
+- **B.** Rent the model and runtime; own the knowledge, state and records
+- **C.** Sign a long contract with one vendor so the service can't change
+- **D.** Use several vendors at once, each one reviewed every quarter
 
 **5.** Where should a company's approved refund threshold live so every worker uses the same value? *Choose one.*
 
-- **A.** In the governed knowledge (KSoR), with an owner and approval
-- **B.** In each worker's memory
-- **C.** In a chat message
-- **D.** In the model
+- **A.** In each worker's memory, set once by the person who owns the rule
+- **B.** In a pinned message in the team's chat, where everyone can see it
+- **C.** In the KSoR, the governed knowledge store, with an accountable owner
+- **D.** In each worker's instructions, copied from the finance manual
 
 **6.** What is memory best used for in a worker? *Choose one.*
 
-- **A.** Continuity, such as preferences and where to look
-- **B.** Payment authority
-- **C.** Final rules
-- **D.** Legal approvals
+- **A.** Final rules, such as approved refund thresholds
+- **B.** Case history, such as who approved each action
+- **C.** Authority, such as which payments it may make
+- **D.** Continuity, such as preferences and where to look
 
 **7.** Which TWO layers decide whether a worker can actually update a customer record, and keep evidence of it? *Choose two.*
 
-- **A.** The DSoR, the governed door that checks and acts
-- **B.** The chat channel
-- **C.** The SSoR case file, where the action is recorded
-- **D.** Memory
+- **A.** The KSoR, which says when records may change
+- **B.** The DSoR, the door that checks and acts
+- **C.** Memory, which recalls past updates to the record
+- **D.** The SSoR case file, where the action is recorded
 
 **8.** A worker reaches people through team chat and email. Which layer is that? *Choose one.*
 
-- **A.** Channels
-- **B.** SSoR
-- **C.** Runtime
+- **A.** Runtime
+- **B.** Channels
+- **C.** SSoR
 - **D.** KSoR
 
 **9.** Which rule keeps a worker trustworthy as it grows? *Choose one.*
 
-- **A.** Use the newest model
-- **B.** Let it act wherever it can
-- **C.** Every action goes through governed layers, with knowledge, state and actions recorded
-- **D.** Store everything in memory
+- **A.** Every action goes through governed layers and is recorded
+- **B.** It may act wherever its tools reach, as long as each act is recorded
+- **C.** It always runs on the newest and most capable model
+- **D.** It keeps everything it learns in memory for next time
 
 **10.** Which part of the architecture can a company most easily swap for another vendor's? *Choose one.*
 
-- **A.** Its approvals
-- **B.** Its own knowledge and records
-- **C.** The runtime
-- **D.** Its case files
+- **A.** The approval records
+- **B.** The knowledge files
+- **C.** The case files
+- **D.** The runtime
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all ten</summary>
 
-**1. B.** Approved rules live in governed knowledge; memory helps continuity but doesn't decide rules. *Domain 5: Configuration and Knowledge Management. Read:* [4.3 Memory remembers](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/memory-remembers/)
+**1. D.** Approved rules live in governed knowledge; memory helps continuity but is never the final word on a rule, even when a person reviewed the chat it came from (A). The customer (B) and the model (C) don't set policy. *Domain 5: Configuration and Knowledge Management. Read:* [4.3 Memory remembers](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/memory-remembers/)
 
-**2. A.** Case state belongs in the SSoR, not memory or the model. *Domain 4: Workflow Design and Integration. Read:* [4.4 SSoR tracks where the work stands](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/ssor-tracks/)
+**2. B.** Case state belongs in the State System of Record (SSoR). Memory (A) isn't a record, the channel (C) carries messages, and the KSoR (D) holds rules, not where each case stands. *Domain 4: Workflow Design and Integration. Read:* [4.4 SSoR tracks where the work stands](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/ssor-tracks/)
 
-**3. C.** Action on real systems goes through a governed door that checks and records. A prompt (D) is only an instruction. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.5 DSoR acts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/dsor-acts/)
+**3. A.** Action on real systems goes through a governed door that checks and records. A prompt (B) is only an instruction, memory (C) isn't a control, and the KSoR (D) holds the rules but doesn't act. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.5 DSoR acts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/dsor-acts/)
 
-**4. C.** Rented above, owned below: the firm owns what makes the worker its own. The others don't protect the firm. *Domain 5: Configuration and Knowledge Management. Read:* [4.6 Rented above, owned below](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/rented-and-owned/)
+**4. B.** Rented above, owned below: the firm owns what makes the worker its own. Chat history (A), a long contract (C) or several vendors under quarterly review (D) doesn't give the firm its own knowledge and records. *Domain 5: Configuration and Knowledge Management. Read:* [4.6 Rented above, owned below](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/rented-and-owned/)
 
-**5. A.** Approved rules belong in the KSoR. *Domain 5: Configuration and Knowledge Management. Read:* [4.2 KSoR knows](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/ksor-knows/)
+**5. C.** Approved rules belong in governed knowledge with an owner. Memory (A) isn't the final word, a chat message (B) isn't governed, and copies (D) drift apart. *Domain 5: Configuration and Knowledge Management. Read:* [4.2 KSoR knows](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/ksor-knows/)
 
-**6. A.** Memory is for continuity, never the final word on rules. *Domain 5: Configuration and Knowledge Management. Read:* [4.3 Memory remembers](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/memory-remembers/)
+**6. D.** Memory is for continuity, never the final word. Rules (A) belong in the KSoR, case history (B) in the SSoR, and authority (C) in the DSoR. *Domain 5: Configuration and Knowledge Management. Read:* [4.3 Memory remembers](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/memory-remembers/)
 
-**7. A, C.** The DSoR acts with checks; the SSoR records state. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.5 DSoR acts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/dsor-acts/)
+**7. B, D.** The DSoR acts, with checks, and the SSoR records state. The KSoR (A) holds the rules but doesn't act or record, and memory (C) isn't evidence. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.5 DSoR acts](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/dsor-acts/)
 
-**8. A.** Channels connect people and systems to the worker. *Domain 4: Workflow Design and Integration. Read:* [4.1 Six layers, six verbs](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/five-layers/)
+**8. B.** Channels connect people and systems to the worker. The runtime (A) is where it runs, and the SSoR (C) and KSoR (D) hold state and knowledge. *Domain 4: Workflow Design and Integration. Read:* [4.1 Six layers, six verbs](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/five-layers/)
 
-**9. C.** The governance rule keeps actions governed and recorded. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.7 The governance rule](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/governance-rule/)
+**9. A.** The governance rule keeps every action governed and recorded. Recording its acts (B) doesn't govern what it may do, and the model (C) and memory (D) don't make it trustworthy. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.7 The governance rule](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/governance-rule/)
 
-**10. C.** The runtime is rented and replaceable; the rest is owned. *Domain 5: Configuration and Knowledge Management. Read:* [4.6 Rented above, owned below](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/rented-and-owned/)
+**10. D.** The runtime is rented and replaceable; approval records (A), knowledge (B) and case files (C) are owned. *Domain 5: Configuration and Knowledge Management. Read:* [4.6 Rented above, owned below](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/rented-and-owned/)
 
 </details>
 

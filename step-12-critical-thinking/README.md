@@ -166,98 +166,98 @@ A defensible note recommends the hold now, with a route to lift it once a writte
 
 **1.** Claude recommends switching suppliers because "Supplier B is 15% cheaper." Before acting, what should the buyer ask first? *Choose one.*
 
-- **A.** What exactly is claimed, what it's based on, what is assumed, and what would change it
-- **B.** How long the analysis took
-- **C.** Whether Claude is confident
-- **D.** Whether a stronger model agrees
+- **A.** Whether a second model, asked separately, reaches the same 15% figure
+- **B.** What is claimed, its basis, its assumptions, what would change it
+- **C.** How confident Claude is in the 15%, on a scale from one to ten
+- **D.** Which supplier the team's analysis recommended this time last year
 
 **2.** An analyst only looked at the reviews that supported Claude's conclusion and skipped the ones that didn't. Which reasoning trap is this? *Choose one.*
 
-- **A.** Seeing only the evidence that agrees
-- **B.** Asking for a second opinion
-- **C.** Trusting a confident tone
-- **D.** Checking the source
+- **A.** Trusting a source's confident tone
+- **B.** Anchoring on the first number seen
+- **C.** Seeing only agreeing evidence
+- **D.** Taking a small sample as the whole
 
 **3.** A manager accepts Claude's recommendation to deny a customer's credit extension without checking it, because "the AI knows best." What has gone wrong? *Choose one.*
 
-- **A.** Nothing; delegation is the point
-- **B.** She should have used memory
-- **C.** Surrender: she handed over the judgment, not just the work
-- **D.** She used the wrong model
+- **A.** Surrender: she handed over the judgment, not just the work
+- **B.** Delegation: she handed over the work, which is the point of AI
+- **C.** Automation: she let a described task run without a person in it
+- **D.** Augmentation: she worked with Claude, then took its view as final
 
 **4.** Claude's analysis says average order value rose 8%. What is the best way to check the figure? *Choose one.*
 
-- **A.** Ask another chat to estimate it
-- **B.** Ask Claude to explain its reasoning
-- **C.** Accept it if it matches your expectation
-- **D.** Recompute it with the app's tools (code on the data file) or by hand from the source
+- **A.** Ask a fresh chat to check the figure again
+- **B.** Recompute it from the data file, with code or by hand
+- **C.** Ask Claude to explain step by step how it arrived at the 8% figure
+- **D.** Accept it if it is close to what the sales team expected this quarter
 
 **5.** Claude's analysis assumes all customers pay within 30 days. The decision depends on it. What should the decision note do? *Choose one.*
 
-- **A.** Remove the recommendation
-- **B.** Hide the assumption
-- **C.** State the assumption and what would change the recommendation if it's wrong
-- **D.** Ask Claude to stop assuming
+- **A.** Drop the recommendation: it rests on an unproven assumption
+- **B.** Keep the assumption out, so the note's recommendation stays clear
+- **C.** Ask Claude to redo the analysis without making any assumptions
+- **D.** State the assumption, and what would change the decision
 
 **6.** A team asks a second AI to check the first AI's market estimate. Both agree. What have they learned? *Choose one.*
 
-- **A.** Nothing at all
-- **B.** The estimate is right
-- **C.** Only that two models agree; check the estimate against real data
-- **D.** That AI is always right
+- **A.** Only that two models agree; check the estimate against real data
+- **B.** That the estimate is right: two independent models agree
+- **C.** That the estimate is probably right within a reasonable margin
+- **D.** Nothing useful; a second AI check is a waste of time and money
 
 **7.** Which TWO are parts of the checkpoint before acting on an output? *Choose two.*
 
-- **A.** What is assumed and what would change it
-- **B.** What exactly is claimed and what it's based on
-- **C.** How long the output is
-- **D.** Which font it uses
+- **A.** How many sources the output cites
+- **B.** What is assumed, and what would change it
+- **C.** How confident the output sounds overall
+- **D.** What exactly is claimed, and what it rests on
 
 **8.** A manager trusts an output because it is written fluently and confidently. Which trap is this? *Choose one.*
 
-- **A.** Seeing only agreeing evidence
-- **B.** Asking for sources
-- **C.** Trusting a confident tone
-- **D.** Recomputing
+- **A.** Seeing only the evidence that agrees
+- **B.** Trusting a confident tone
+- **C.** Treating agreement as proof
+- **D.** Anchoring on the first answer
 
 **9.** Why does judgment become more important, not less, when AI does more of the work? *Choose one.*
 
-- **A.** Because AI is slow
-- **B.** Because AI can't write
-- **C.** It doesn't
-- **D.** Because someone must decide what to trust, what to check and what to do; that stays human
+- **A.** Because AI makes more mistakes as it takes on larger tasks
+- **B.** Because AI needs a person to rewrite its drafts before use
+- **C.** Because someone must decide what to trust, check and do
+- **D.** Because regulators require a human to read every AI output
 
 **10.** Claude recommends Option A. Which item must a one-page decision note include? *Choose one.*
 
-- **A.** Claude's confidence score
-- **B.** The model version only
-- **C.** A long history of the company
-- **D.** Who decides, the options, the evidence and the assumptions
+- **A.** Who decides, the options, the evidence, the assumptions
+- **B.** Claude's confidence score, and the model version on record
+- **C.** The full analysis, so readers can follow every step of it
+- **D.** The recommendation and a summary of why Claude made it
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all ten</summary>
 
-**1. A.** The checkpoint's four questions separate claim, evidence and assumptions. Confidence (C) and agreement (D) aren't evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.2 The checkpoint](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/the-checkpoint/)
+**1. B.** The checkpoint's four questions separate claim, evidence and assumptions. Agreement (A) and confidence (C) aren't evidence, and a past recommendation (D) doesn't test this claim. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.2 The checkpoint](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/the-checkpoint/)
 
-**2. A.** Looking only at agreeing evidence is confirmation bias, a named reasoning trap. The others are not traps. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/)
+**2. C.** Looking only at the evidence that agrees is confirmation bias. The analyst didn't rely on a source's tone (A), a first number (B) or a small sample (D); she skipped the reviews that disagreed. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/)
 
-**3. C.** Delegating work is fine; surrendering the judgment is not. A person still decides and owns the decision. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.4.6 Delegate the work, keep the judgment](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/delegate-not-surrender/)
+**3. A.** Delegating work is fine; surrendering the judgment is not, and a person still decides and owns the decision. B calls it ordinary delegation, and C and D name ways of working, not what went wrong. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.4.6 Delegate the work, keep the judgment](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/delegate-not-surrender/)
 
-**4. D.** Recompute from the source with tools. Explanations (B) and expectations (C) aren't checks; an estimate (A) is another guess. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.7 Check an answer with your app's tools](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/both-ai-vendors/)
+**4. B.** Recompute from the source with tools. A fresh chat's check (A) is another guess, an explanation (C) isn't a check, and matching expectations (D) is a trap. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.7 Check an answer with your app's tools](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/both-ai-vendors/)
 
-**5. C.** A decision note shows assumptions and what would change it. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.5 Deciding, and explaining why](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/deciding-and-explaining-why/)
+**5. D.** A decision note shows its assumptions and what would change it. Dropping the recommendation (A) goes too far, hiding the assumption (B) misleads, and analysis without assumptions (C) isn't possible. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.5 Deciding, and explaining why](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/deciding-and-explaining-why/)
 
-**6. C.** AI checking AI can help, but agreement isn't evidence. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/)
+**6. A.** AI checking AI can surface problems, but agreement isn't evidence. B and C treat agreement as proof, and D throws away a useful check. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/)
 
-**7. A, B.** The checkpoint asks about claim, evidence, assumptions and what would change it. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.2 The checkpoint](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/the-checkpoint/)
+**7. B, D.** The checkpoint asks about claim, evidence, assumptions and what would change it. A count of sources (A) and tone (C) aren't part of it. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.2 The checkpoint](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/the-checkpoint/)
 
-**8. C.** Confident tone is a reasoning trap. *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/)
+**8. B.** Fluent, confident writing is not evidence, and trusting it is a named trap. The manager didn't filter evidence (A), compare answers (C) or anchor on a number (D). *Domain 2: Output Evaluation and Quality Control. Read:* [0.4.4 Reasoning traps, and using AI to check AI](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/reasoning-traps/)
 
-**9. D.** Judgment is the job when production is delegated. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.4.1 Why judgment is the job](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/why-judgment-is-the-job/)
+**9. C.** When production is delegated, judgment is the job: deciding what to trust, what to check and what to do stays human. The others give reasons the book doesn't. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [0.4.1 Why judgment is the job](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/why-judgment-is-the-job/)
 
-**10. D.** A decision note lays out options, evidence, assumptions and who decides. *Domain 1: Task Definition and Prompting. Read:* [0.4.5 Deciding, and explaining why](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/deciding-and-explaining-why/)
+**10. A.** A decision note lays out who decides, the options, the evidence and the assumptions. Confidence (B) isn't evidence, the full analysis (C) isn't a one-page note, and Claude's reasons (D) leave out the other options and who decides. *Domain 1: Task Definition and Prompting. Read:* [0.4.5 Deciding, and explaining why](https://agentfactory.panaversity.org/how-ai-works/critical-thinking/deciding-and-explaining-why/)
 
 </details>
 
