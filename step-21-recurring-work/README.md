@@ -173,98 +173,98 @@ In step-21-recurring-work/work/role-contract.md, add both jobs under Triggers an
 
 **1.** A team wants a worker to check new payments every time one arrives, rather than each Monday. What kind of trigger is this? *Choose one.*
 
-- **A.** Random
-- **B.** Scheduled
-- **C.** Manual
-- **D.** Event-triggered
+- **A.** Scheduled
+- **B.** Event-triggered
+- **C.** Manually started
+- **D.** Continuously running
 
 **2.** A recurring worker notices a customer's address seems wrong and, unasked, updates it in the system. Its envelope allows only drafting. What should govern this initiative? *Choose one.*
 
-- **A.** Initiative is always welcome
-- **B.** Initiative stays inside the authority already granted: here it may recommend or draft the change, not execute it
-- **C.** Memory decides
-- **D.** The model decides
+- **A.** Initiative is welcome when it fixes a clear error, as here
+- **B.** It may update records it is confident about, and log each one
+- **C.** It may draft or recommend the change, but not make it itself
+- **D.** It may change records, if the owner reviews them that week
 
 **3.** A delegation map is drawn for month-end. Which TWO belong on it? *Choose two.*
 
-- **A.** Each step, with who does it: the worker or a named person
-- **B.** What supports each step (files, tools, approvals)
-- **C.** The colour of each box
-- **D.** The model's release date
+- **A.** The model and effort used for each step
+- **B.** How long each step took last month
+- **C.** Each step, and who does it: the worker or a person
+- **D.** What supports each step: files, tools, approvals
 
 **4.** A weekly worker reads its case file, which says a customer was "on hold as of Monday." It's now Thursday. How should the worker treat that? *Choose one.*
 
-- **A.** As the latest known, with its date; check current state before acting on it
-- **B.** As a memory to delete
-- **C.** As the truth now
-- **D.** As outdated and ignore it
+- **A.** As the truth now: the case file is the official record
+- **B.** As outdated, so the worker ignores it and starts the case over
+- **C.** As a memory to delete: it is more than three days old
+- **D.** As the latest known, with its date; check before acting
 
 **5.** A weekly report job must run every Monday without anyone starting it. Which TWO must its job sheet state? *Choose two.*
 
-- **A.** The model's temperature
-- **B.** The trigger and the exact inputs it reads
-- **C.** Who checks the output, and by when
-- **D.** The colour of the chart
+- **A.** The trigger and the exact inputs it reads
+- **B.** The model's settings for each weekly run
+- **C.** The chart style the report should use
+- **D.** Who checks the output, and by when
 
 **6.** A recurring job sometimes runs before the new sales file arrives. What is the best fix? *Choose one.*
 
-- **A.** Have it check that the input file is present and current, and stop with a clear message if not
-- **B.** Run it twice
-- **C.** Tell it to guess the missing numbers
-- **D.** Run it later and hope
+- **A.** Run it twice each Monday, so one of the runs sees the new file
+- **B.** Move it to Monday evening and have a person review the output
+- **C.** Check the input is there and current; stop with a message if not
+- **D.** Let it use last week's file when the new one hasn't arrived yet
 
 **7.** Which task is the best fit for an agent that runs on its own? *Choose one.*
 
-- **A.** A repeated report with clear inputs and a person who checks it
-- **B.** Deciding whether to fire a supplier
-- **C.** Negotiating a price live with a customer
-- **D.** Signing contracts
+- **A.** Deciding whether to end a contract with a late supplier
+- **B.** A repeated report with clear inputs, checked by a person
+- **C.** Negotiating a price live with a customer on a call
+- **D.** Approving exceptions to the expense policy after review
 
 **8.** While preparing a report, a worker also emails a supplier it thinks is late. No one asked it to. What should govern this? *Choose one.*
 
-- **A.** Nothing, it was helpful
-- **B.** Turning off the report
-- **C.** A bigger model
-- **D.** A rule on what it may do unasked: suggest, but never contact anyone outside
+- **A.** A rule on unasked actions: it may suggest, never contact outsiders
+- **B.** Nothing more: the email was helpful, and the supplier really was late
+- **C.** A larger model, which judges better when to email suppliers
+- **D.** A review of its sent emails at the end of each week
 
 **9.** A worker in a shared team project gets a request from a new intern to change a shared policy file. What should happen? *Choose one.*
 
-- **A.** Change it and tell the owner later
-- **B.** Make the change
-- **C.** Treat the file's named owner as the one whose approval counts, and draft the change for them
-- **D.** Ask the model to decide
+- **A.** Make the change: the intern is a member of the project
+- **B.** Make the change, then have the owner review and approve it
+- **C.** Ask Claude to judge whether the change is reasonable
+- **D.** Draft it for the file's named owner, whose approval counts
 
 **10.** A manager asks a worker to research how three competitors price a service and recommend one option. Which surface and setup fit best? *Choose one.*
 
-- **A.** A quick chat with no files
-- **B.** An image tool
-- **C.** A spreadsheet formula
-- **D.** A project with research turned on and the brief, so it can search, cite sources and keep the work in one place
+- **A.** A project with research on, holding the brief and the work
+- **B.** A quick chat, with the three competitors' names pasted in
+- **C.** A spreadsheet artifact filled in from the model's own knowledge
+- **D.** A scheduled task that checks the competitors' prices each week
 
 ### Answers
 
 <details>
 <summary>Open the answers only after you have answered all ten</summary>
 
-**1. D.** Started by something happening is event-triggered; started by the clock is scheduled. *Domain 4: Workflow Design and Integration. Read:* [9.2 Give every run what it needs](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/scheduled-and-event-triggered/)
+**1. B.** Started by something happening is event-triggered; started by the clock is scheduled (A). A manually started run (C) needs a person, and "continuously running" (D) isn't a kind of trigger. *Domain 4: Workflow Design and Integration. Read:* [9.2 Give every run what it needs](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/scheduled-and-event-triggered/)
 
-**2. B.** Unasked initiative never exceeds granted authority. Executing beyond drafting breaks the envelope. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [9.3 Govern what it does unasked](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/governing-initiative/)
+**2. C.** Unasked initiative stays inside the authority already granted, so executing beyond drafting breaks the envelope. A, B and D let it act beyond drafting. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [9.3 Govern what it does unasked](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/governing-initiative/)
 
-**3. A, B.** A delegation map lists steps, who does each and what supports it. *Domain 4: Workflow Design and Integration. Read:* [9.1 Decide what runs without you, and who does each step](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/fit-the-workflow/)
+**3. C, D.** A delegation map lists the steps, who does each and what supports it. The model (A) and past timings (B) aren't part of it. *Domain 4: Workflow Design and Integration. Read:* [9.1 Decide what runs without you, and who does each step](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/fit-the-workflow/)
 
-**4. A.** A case file shows the latest known with its date, not the truth now. *Domain 4: Workflow Design and Integration. Read:* [9.2 Give every run what it needs](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/scheduled-and-event-triggered/)
+**4. D.** A case file shows the latest known state with its date, not the truth now (A). Ignoring it (B) or deleting it (C) throws away useful state. *Domain 4: Workflow Design and Integration. Read:* [9.2 Give every run what it needs](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/scheduled-and-event-triggered/)
 
-**5. B, C.** Every run needs its trigger, inputs and a named checker. (A) and (D) are not what governs the run. *Domain 4: Workflow Design and Integration. Read:* [9.2 Give every run what it needs](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/scheduled-and-event-triggered/)
+**5. A, D.** Every run needs its trigger, its inputs and a named checker. Model settings (B) and chart style (C) don't govern the run. *Domain 4: Workflow Design and Integration. Read:* [9.2 Give every run what it needs](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/scheduled-and-event-triggered/)
 
-**6. A.** A job should check its inputs and stop rather than guess. (C) invents data, and (B) and (D) don't check. *Domain 4: Workflow Design and Integration. Read:* [9.2 Give every run what it needs](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/scheduled-and-event-triggered/)
+**6. C.** A job should check its inputs and stop rather than guess. Running twice (A) or later with a review of the output (B) still doesn't check the input, and last week's file (D) gives wrong figures. *Domain 4: Workflow Design and Integration. Read:* [9.2 Give every run what it needs](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/scheduled-and-event-triggered/)
 
-**7. A.** Clear, repeated, checkable work fits. The others need a person's judgment or signature. *Domain 3: Capability, Model, and Context Selection. Read:* [9.1 Decide what runs without you, and who does each step](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/fit-the-workflow/)
+**7. B.** Clear, repeated, checkable work fits an agent that runs on its own. The others need a person's judgment or authority. *Domain 3: Capability, Model, and Context Selection. Read:* [9.1 Decide what runs without you, and who does each step](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/fit-the-workflow/)
 
-**8. D.** Initiative needs its own limits. (A) accepts unasked outward action, and (B) and (C) don't address it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [9.3 Govern what it does unasked](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/governing-initiative/)
+**8. A.** Initiative needs its own limits. Accepting it (B) allows unasked outward action, and a model (C) or a weekly review (D) doesn't stop it. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [9.3 Govern what it does unasked](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/governing-initiative/)
 
-**9. C.** In a shared room, the knowledge owner approves. (A) and (B) skip them, and (D) hands it to the model. *Domain 5: Configuration and Knowledge Management. Read:* [9.6 The worker in a shared room](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/shared-room/)
+**9. D.** In a shared room, the knowledge owner approves before the change. A skips the owner, B asks for approval only after the change is made, and C hands the decision to the model. *Domain 5: Configuration and Knowledge Management. Read:* [9.6 The worker in a shared room](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/shared-room/)
 
-**10. D.** A research job needs search, citations and a place to keep the work. (A), (B) and (C) can't do that. *Domain 3: Capability, Model, and Context Selection. Read:* [9.7 One deliverable, from question to plan](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/one-deliverable/)
+**10. A.** A research job needs search, citations and a place to keep the work. A plain chat (B) and the model's knowledge (C) don't cite current sources, and a schedule (D) isn't needed for a one-off. *Domain 3: Capability, Model, and Context Selection. Read:* [9.7 One deliverable, from question to plan](https://agentfactory.panaversity.org/managing-ai-workers/work-that-runs-without-you/one-deliverable/)
 
 </details>
 
