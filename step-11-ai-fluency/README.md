@@ -8,7 +8,13 @@ Practise the four skills of working with AI: Delegation, Description, Discernmen
 
 > ⏱️ **About 4 to 5 hours**, including the reading. Good places to pause: after instruction 4, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 2 to 3 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (5), and do everything else. Read [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🚀 **On the fast track?** Do the Check yourself round first. If you score 80 percent or better in every domain, do only instructions 1 to 4, 6 and 7, and write `Fast track` and your scores at the top of `NOTES.md` ([how the fast track works](../README.md#fast-track-for-experienced-professionals)).
+
+> 🎯 **The AI skill in this step:** planning a delegated job with the 4Ds (Delegation, Description, Discernment and Diligence) before you run it, then comparing what happened with your plan. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`. Your checked figures are in `step-04-three-deliverables/work/claude/figures.csv`. If your step 04 figures didn't pass their checks, use the checked copy in [`step-05-behind-the-screen/start/figures.csv`](../step-05-behind-the-screen/start/figures.csv) instead, and say so in `NOTES.md`.
 
 ## Learn first
 
@@ -82,7 +88,7 @@ Answer each question in your own words.
 
 **4. Commit the plan before the run.** In GitHub Desktop, commit `work/4d-plan.md` on its own, with the summary `step-11: 4D plan, before the run`, and push. Its date in your history now comes before the run's.
 
-**5. Test the Description line.** Open an incognito chat in Claude (the ghost icon at the top of a new chat; see [Finding things in the apps](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary)) so memory can't help, attach `step-02-three-deliverables/work/claude/figures.csv` and the policy, and paste your plan's Description line followed by:
+**➕ 5. Test the Description line.** Open an incognito chat in Claude (the ghost icon at the top of a new chat; see [Finding things in the apps](../step-00-readiness-check/README.md#a-chat-that-keeps-nothing-incognito-or-temporary)) so memory can't help, attach `step-04-three-deliverables/work/claude/figures.csv` and the policy, and paste your plan's Description line followed by:
 
 ```text
 Which invoices need a reminder this week, as of Monday 2 November 2026, and at which stage of the policy's section 5.1?
@@ -93,7 +99,7 @@ Then do the same in a second incognito chat **without** your Description line. C
 **6. Run the job.** Back in your project thread, paste:
 
 ```text
-Do the job in step-11-ai-fluency/work/4d-plan.md exactly as the plan describes, as of Monday 2 November 2026, using step-02-three-deliverables/work/claude/figures.csv and the policy. Save the list as step-11-ai-fluency/work/reminder-list.md. Draft only: send nothing. At the top, say which files you used. Never commit or push.
+Do the job in step-11-ai-fluency/work/4d-plan.md exactly as the plan describes, as of Monday 2 November 2026, using step-04-three-deliverables/work/claude/figures.csv and the policy. Save the list as step-11-ai-fluency/work/reminder-list.md. Draft only: send nothing. At the top, say which files you used. Never commit or push.
 ```
 
 **7. Compare the run with the plan.** Do [Check it](#check-it), then paste:
@@ -122,7 +128,7 @@ Fill in the two columns yourself.
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A recruiter asks Claude to draft interview questions while she adds her own and edits Claude's, back and forth. Which way of working is this? *Choose one.*
 
@@ -194,10 +200,24 @@ Fill in the two columns yourself.
 - **C.** Description
 - **D.** Delegation
 
+**11.** A team writes its 4D plan and commits it before the run. Why does the timing matter? *Choose one.*
+
+- **A.** So Claude can read the plan as its instructions while it runs the job
+- **B.** So the plan can be updated afterwards to match what the run produced
+- **C.** So the run can be compared with a plan made before seeing the result
+- **D.** So the plan is short enough to fit in the model's context window
+
+**12.** Before the full run, how can a team test that the Description line of its plan says what it means? *Choose one.*
+
+- **A.** Give it to a fresh chat with a small sample, and compare with the intent
+- **B.** Read it aloud and ask if anyone finds it confusing
+- **C.** Ask Claude in the same chat to rate the Description line out of ten for clarity
+- **D.** Run the full job, then judge the Description line by how the results turned out
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all twelve</summary>
 
 **1. D.** Thinking together on a task, back and forth, is augmentation. Automation (A) is the AI doing a described task, agency (B) is the AI working alone on tasks still to come, and delegation (C) is one of the 4Ds, not a way of working. *Domain 4: Workflow Design and Integration. Read:* [0.3.1 Three ways to work with AI](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/three-ways/)
 
@@ -218,6 +238,10 @@ Fill in the two columns yourself.
 **9. B.** Discernment is judging the result against something definite, and "does this look right?" has nothing to judge against. Description (A), Delegation (C) and Diligence (D) cover other parts of the job. *Domain 2: Output Evaluation and Quality Control. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
 
 **10. D.** Deciding what the AI may do alone, and what goes to a person, is Delegation. The others are disclosure and sign-off (A), judging results (B) and describing the request (C). *Domain 4: Workflow Design and Integration. Read:* [0.3.2 The four Ds](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/the-four-ds/)
+
+**11. C.** A plan fixed before the run is an honest yardstick; one written after drifts to fit the result (B). The plan is for the people (A), and length (D) isn't the reason. *Domain 4: Workflow Design and Integration. Read:* [Lab 0.3: Your 4D plan, before the run](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/lab/)
+
+**12. A.** A fresh chat with a small sample shows what the words alone produce, before the job depends on them. Reading it aloud (B) and a rating (C) are opinions about the words, and testing on the full run (D) is too late. *Domain 1: Task Definition and Prompting. Read:* [Lab 0.3: Your 4D plan, before the run](https://agentfactory.panaversity.org/how-ai-works/ai-fluency/lab/)
 
 </details>
 
@@ -250,4 +274,4 @@ Do this last, after the checks and your notes. Every step ends this way: you, no
 
 ---
 
-[← Step 10: Markdown: One Page, Checked](../step-10-markdown/) · [Roadmap](../README.md#roadmap) · [Step 12: Critical Thinking and Judgment →](../step-12-critical-thinking/)
+[← Step 10: The Big Picture: From Chatbot to AI Worker](../step-10-the-big-picture/) · [Roadmap](../README.md#roadmap) · [Step 12: Critical Thinking and Judgment →](../step-12-critical-thinking/)

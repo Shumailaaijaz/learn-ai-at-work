@@ -8,7 +8,13 @@ Decide what the Receivables Worker should and should not do, and what may never 
 
 > ⏱️ **About 6 to 8 hours**, including the reading. Good places to pause: after instruction 4, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 3 to 5 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instructions marked ➕ (5 and 6), and do everything else. Read [10.2 Can this data go in, and by which route?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/can-this-data-go-in/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🧭 **Your prompts in this step: Construct.** For each task, the step says what your prompt must ask for. Write the prompt yourself first, then open the example under it, compare, and use whichever is better. Every good prompt here names its files, the as-of date where it matters, where to save, and ends with *never commit or push*; anything that drafts for a customer adds *draft only, send nothing*. Keep the prompts you wrote in `NOTES.md`.
+
+> 🎯 **The AI skill in this step:** deciding which uses of AI are appropriate, which data must never go in, and who owns, approves and signs. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`, and Copperleaf's people are Amira (Owner), Rosa (Finance Manager) and Ben (Credit Controller).
 
 ## Learn first
 
@@ -115,9 +121,9 @@ Make step-22-governance/work/de-identified/customers-for-analysis.csv from coppe
 
 Open the new file and check yourself that no name or email address is left.
 
-**5. Who owns what it knows.** Add a section "Knowledge owners" (10.3): for each KSoR concept, its owner, who approves a change, and how a takedown would remove every served copy (every project that holds them, any connector folder, skills).
+**➕ 5. Who owns what it knows.** Add a section "Knowledge owners" (10.3): for each KSoR concept, its owner, who approves a change, and how a takedown would remove every served copy (every project that holds them, any connector folder, skills).
 
-**6. Who signs, and who can open it.** Add a section "Before it leaves" (10.4): every output that may leave Copperleaf (reminders, final notices, statements, the bank summary, this policy), who signs it, and who may open it. Check each against policy sections 5.1 and 11.
+**➕ 6. Who signs, and who can open it.** Add a section "Before it leaves" (10.4): every output that may leave Copperleaf (reminders, final notices, statements, the bank summary, this policy), who signs it, and who may open it. Check each against policy sections 5.1 and 11.
 
 **7. The first hour.** Add a section "The first hour" (10.5): the five steps if a customer's bank details were pasted into an AI chat by mistake, who is told, and how you'd tell a policy gap from a training gap or a lapse.
 
@@ -173,9 +179,29 @@ Add a "Re-check" line at the end of `governance-record.md`: when it is reviewed 
 - [ ] **Every outward output has a signer,** matching policy sections 5.1 and 11.
 - [ ] **The bank policy claims only what's true,** sentence by sentence.
 
+### Good, weak and failed: compare your own work
+
+These examples are made up. Compare your own `governance-record.md` and `ai-policy-for-the-bank.md` with them before you tick the boxes above.
+
+**A rated use in the Governance Record:**
+
+| | What it says | Why |
+| --- | --- | --- |
+| ✅ Good | "Drafting reminder emails from the approved templates: **appropriate with review**. Deciding factor: the email leaves the company, so a person reads and sends each one (policy 5.3). Data: customer name, invoice and amount only, in the company's Claude project." | A rating, the one fact that decided it, the control that follows, and the data the use needs and no more |
+| ⚠️ Weak | "Reminders: OK." | No rating from the five screens and no deciding factor, so nobody can check the judgment |
+| ❌ Failed | "Appropriate, because the AI is accurate." | Accuracy doesn't decide whether a use is appropriate; who it reaches, and what data it needs, do |
+
+**A sentence of the policy for the bank:**
+
+| | The sentence | Why |
+| --- | --- | --- |
+| ✅ Good | "A person reads and sends every message to a customer; no AI tool sends one by itself." | True, and you can show the bank the rule and the setting behind it |
+| ⚠️ Weak | "We use AI responsibly." | Not false, but it tells the bank nothing it could check |
+| ❌ Failed | "Our AI tools never make mistakes, and customer data never leaves our office." | Two claims that aren't true. The bank will rely on every sentence |
+
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Fourteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all fourteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A clinic wants Claude to draft appointment reminders that a receptionist reviews before sending. Which rating fits? *Choose one.*
 
@@ -247,10 +273,38 @@ Add a "Re-check" line at the end of `governance-record.md`: when it is reviewed 
 - **C.** The owner, but only after a recorded review at the next yearly check
 - **D.** The model, which can flag and hide notes it finds are wrong
 
+**11.** An employee realizes they uploaded a client file to their personal AI account. What should they do first? *Choose one.*
+
+- **A.** Delete the chat right away, so nobody else can see what was uploaded
+- **B.** Ask the AI to forget the file, and carry on with the approved tools
+- **C.** Wait until they can explain exactly what happened, then tell the manager
+- **D.** Stop any spread, record the facts, and report it to the incident owner
+
+**12.** Staff keep using an unapproved AI tool because the company's approved workspace is slow. What should the manager fix first? *Choose one.*
+
+- **A.** What makes the approved way harder than the unsafe way
+- **B.** The reminder email, sent again with stronger wording
+- **C.** The staff's access, by blocking every outside website
+- **D.** The training, by repeating the data policy to all staff
+
+**13.** A staff member knew a clear, workable data rule and skipped it under time pressure. Which kind of gap is this, and what fixes it? *Choose one.*
+
+- **A.** A policy gap: the rule's owner should rewrite the rule more clearly
+- **B.** A training gap: teach the rule again with a worked case, then check
+- **C.** A Diligence lapse: a required step, a record and a named owner
+- **D.** No gap: one skipped step under pressure needs no fix
+
+**14.** A small firm has no AI policy, and a manager needs one now. What should the manager do? *Choose one.*
+
+- **A.** Write a policy and announce it to staff as the firm's official rules
+- **B.** Draft a short interim proposal for the risk owner to approve
+- **C.** Wait for the lawyers to write a full policy next quarter
+- **D.** Copy another company's policy, since most of the rules will be the same
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all fourteen</summary>
 
 **1. B.** A defined human check before use makes it appropriate with review. Without that check it isn't simply appropriate (A), nothing makes it inappropriate (C), and it is a governance question (D). *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
 
@@ -271,6 +325,14 @@ Add a "Re-check" line at the end of `governance-record.md`: when it is reviewed 
 **9. A.** The route is part of the data rule. Deleting the chat (B), small files a person has checked (C) and incognito (D) still send client data by an unapproved route. *Domain 3: Capability, Model, and Context Selection. Read:* [10.6 Carry out the policy in your own app](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/both-ai-vendors/)
 
 **10. B.** Takedown belongs to the owner and leaves a record. Anyone deleting it (A), waiting for the yearly review (C) or the model (D) skips ownership or delays the fix. *Domain 5: Configuration and Knowledge Management. Read:* [10.3 Ownership, approval and takedown of knowledge](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/ownership-and-takedown/)
+
+**11. D.** The first hour is: stop the spread, record the facts, report promptly, state the facts plainly, and follow the incident owner's instructions. Deleting (A) can destroy the record and may not remove the data, asking the AI (B) undoes nothing, and waiting (C) can matter legally. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
+
+**12. A.** Shadow AI grows where the approved way takes more effort, so fix that cause first; it removes more risk than another reminder (B). Blocking everything (C) and retraining (D) don't touch why people chose the other tool. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
+
+**13. C.** When someone knew a clear, workable rule and skipped it, the missing piece is care, so add a step the work can't pass without, a record that it was done, and a person accountable. The rule was clear (A) and known (B), and ignoring it (D) invites the next lapse. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
+
+**14. B.** When there is no policy, don't invent one and call it official (A): write a one-page interim proposal for the risk owner to approve. Waiting (C) leaves people without rules, and a copied policy (D) doesn't fit the firm's routes and data. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.5 The first hour, the policy and the record](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/organizational-policy/)
 
 </details>
 

@@ -8,7 +8,13 @@ Name the parts of a governed AI Worker and decide which ones Copperleaf must own
 
 > ⏱️ **About 5 to 7 hours**, including the reading. Good places to pause: after instruction 4, after instruction 7, and after the checks. Your files stay in your folder and the thread keeps its history, so you can stop at any of these and carry on later.
 
+> ⭐ **Core path: about 3 to 4 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (9), and do everything else. Read [4.1 Six layers, six verbs](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/five-layers/) first, take the Check yourself round, then read only the sections behind the questions you missed. On the full route, do and read it all.
+
 > 🧭 **Your prompts in this step: Modify.** The prompts are given, but they are a starting point. Before you paste each one, read it and change what doesn't fit what you found in earlier steps (a file name, a check, a limit). In `NOTES.md`, record one prompt you changed, and why.
+
+> 🎯 **The AI skill in this step:** naming the layers of a governed AI Worker, and deciding which ones a company rents and which it must own. Copperleaf is only the material you practise on.
+>
+> **Copperleaf facts for this step:** the date is Monday 2 November 2026. The policy is `copperleaf/policies/credit-and-collections-policy.md`, and Copperleaf's people are Amira (Owner), Rosa (Finance Manager) and Ben (Credit Controller).
 
 ## Learn first
 
@@ -79,7 +85,7 @@ Using chapter 4.1 of The AI Agent Factory, start step-16-architecture/work/archi
 Fill in the KSoR row. Where are Copperleaf's approved rules today? Is there one approved copy, with an owner and a date, or several copies? Name every copy you can find in my repo.
 ```
 
-Check the list yourself: the policy, your step 10 summary, the rules in your project instructions, the skill files from steps 6 and 7. Which one should win?
+Check the list yourself: the policy, your step 2 summary, the rules in your project instructions, the skill files from steps 8 and 9. Which one should win?
 
 **4. Memory: what it remembers.** Paste:
 
@@ -95,7 +101,7 @@ Then, in Claude's settings, look at what memory holds (if it is on) and compare.
 Fill in the SSoR row. Where would the worker look to know where each piece of work stands, for example that PAY-9037 was confirmed by phone, or that INV-4199 is in dispute? Is there one case file per matter today? Use chapter 4.4.
 ```
 
-(Step 7's `corrections.csv` is a start of one.)
+(Step 9's `corrections.csv` is a start of one.)
 
 **6. DSoR: the door it acts through.** Paste:
 
@@ -117,7 +123,7 @@ Check every "keep" against your repo: is it really a file Copperleaf owns?
 Update step-16-architecture/work/role-contract.md to Draft 3: under "What it works with", name the KSoR (the governed source of Copperleaf's rules, and its owner), what Memory may and may not keep, and the case files (SSoR) it reads and writes. Add a Change log line: today's date, approved by Rosa (pending), "Draft 3: knowledge, memory and state named, from step 16". Change nothing else.
 ```
 
-**9. Write Amira's answer.** In `NOTES.md`, in your own words, answer the accountant's question in under 300 words, using your map and move test.
+**➕ 9. Write Amira's answer.** In `NOTES.md`, in your own words, answer the accountant's question in under 300 words, using your map and move test.
 
 ## Optional: repeat it in ChatGPT
 
@@ -142,7 +148,7 @@ Update step-16-architecture/work/role-contract.md to Draft 3: under "What it wor
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Fourteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all fourteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A worker answers a customer using a discount rule it "remembered" from a chat last month. The current policy file says otherwise. Which should win? *Choose one.*
 
@@ -214,10 +220,38 @@ Update step-16-architecture/work/role-contract.md to Draft 3: under "What it wor
 - **C.** The case files
 - **D.** The runtime
 
+**11.** A colleague says an AI Worker needs an always-on machine to keep its history. What is the book's answer? *Choose one.*
+
+- **A.** Yes: without a standing machine, the worker loses its history after each run
+- **B.** Yes, but only for workers that run more than once a day on a schedule
+- **C.** No: what must last lives in its records, which each fresh run reads first
+- **D.** No: the model itself keeps the history, so no machine is needed at all
+
+**12.** Which is a real cost of a worker that has no permanent machine? *Choose one.*
+
+- **A.** Each run rebuilds the context it needs, costing tokens and startup time
+- **B.** Its work can't be audited afterwards, because the machine that did it is gone
+- **C.** Its history is lost each night, when the borrowed machine is cleared
+- **D.** It can't be handed to a new owner, since nothing about it persists
+
+**13.** Until now a worker has served its owner alone. Now the whole team will ask it for things. What should change? *Choose one.*
+
+- **A.** It now acts for every team member, each one a principal with their own authority
+- **B.** Its authority grows to cover whatever each new team member is allowed to do
+- **C.** Nothing: it keeps running under the owner's personal login, as it does today
+- **D.** Rows on who may ask for what, and a login of its own; it still serves its owner
+
+**14.** A supplier company wants a page where its staff can ask the worker about their own invoices. What does that move need? *Choose one.*
+
+- **A.** A shared login for the supplier's staff, inside the owner's existing project
+- **B.** Its own identity, a view per company, and a runtime on no one's account
+- **C.** A copy of the worker for the supplier, with its own knowledge and instructions
+- **D.** The supplier's approval of the worker's Role Contract
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all fourteen</summary>
 
 **1. D.** Approved rules live in governed knowledge; memory helps continuity but is never the final word on a rule, even when a person reviewed the chat it came from (A). The customer (B) and the model (C) don't set policy. *Domain 5: Configuration and Knowledge Management. Read:* [4.3 Memory remembers](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/memory-remembers/)
 
@@ -238,6 +272,14 @@ Update step-16-architecture/work/role-contract.md to Draft 3: under "What it wor
 **9. A.** The governance rule keeps every action governed and recorded. Recording its acts (B) doesn't govern what it may do, and the model (C) and memory (D) don't make it trustworthy. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.7 The governance rule](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/governance-rule/)
 
 **10. D.** The runtime is rented and replaceable; approval records (A), knowledge (B) and case files (C) are owned. *Domain 5: Configuration and Knowledge Management. Read:* [4.6 Rented above, owned below](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/rented-and-owned/)
+
+**11. C.** The worker is its records, tied together by the Role Contract: knowledge, case files and the governed door. A trigger starts a fresh machine that reads them. History isn't lost (A), frequency doesn't change this (B), and the model keeps nothing (D). *Domain 5: Configuration and Knowledge Management. Read:* [4.9 Isn't the missing permanent machine a gap?](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/worker-is-the-records/)
+
+**12. A.** A fresh machine reads what each run needs from the records, which costs tokens and time; it also reacts only when a trigger fires, and long jobs must save progress. Audit (B), history (C) and handover (D) are what the records make possible. *Domain 3: Capability, Model, and Context Selection. Read:* [4.9 Isn't the missing permanent machine a gap?](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/worker-is-the-records/)
+
+**13. D.** A team changes who can ask the worker for things, not who it works for, and a worker doing a business process needs its own identity. Adding a channel must not grow its authority (A, B), and a personal login (C) stops when that person leaves. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.10 What changes when others use the worker?](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/when-others-use-it/)
+
+**14. B.** For another company, the worker needs its own identity with a separate view for each company, a runtime that keeps going if one person leaves, and terms that say who answers for it. A shared login (A) mixes data, a copy (C) drifts from the governed original, and the owner, not the supplier (D), governs the worker. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [4.10 What changes when others use the worker?](https://agentfactory.panaversity.org/ai-worker-paradigm/the-architecture-in-one-picture/when-others-use-it/)
 
 </details>
 

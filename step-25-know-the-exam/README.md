@@ -8,9 +8,13 @@ The first of three exam-preparation steps, built on the book's [Appendix C](http
 
 > ⏱️ **About 6 to 8 hours**, including one hour for the Basic Concepts sample exam and two hours for the full sample exam. Good places to pause: after instruction 4, after instruction 7, and after instruction 8. Sit each sample exam in one sitting, against the clock.
 
+> ⭐ **Core path: about 4 to 6 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instruction marked ➕ (5), and do everything else. Read [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think) first, and the step's other lessons when an instruction needs them. On the full route, do and read it all.
+
 > 🧭 **Your prompts in this step: On your own.** There are no prompts to copy. Each instruction gives the task and its checks; you write the prompt, run it and verify the result. Keep the prompts you wrote in `work/prompts.md`.
 
 > 🆓 **On the free route:** everything in this step works on a free plan, and the book's sample exams are free. If instruction 4 finds a guide task you could only simulate, such as connecting a data source, say so: on the exam you still need to know how it works in Claude.
+
+> 🎯 **The AI skill in this step:** reading a short scenario about someone else's AI work and choosing the best next step, quickly and without AI.
 
 ## Learn first
 
@@ -94,7 +98,7 @@ When it is done, ask Claude to check your table against the Appendix C page (pas
 
 **4. Check the practice the guide asks for.** The guide asks you to do eight tasks in Claude itself, and Appendix C's [Practice in Claude, as the guide asks](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#practice-in-claude-as-the-guide-asks) lists them with the book's lab tasks. Make `work/practice-in-claude.md`: one row per task, with the step and file where you did it in this bootcamp (the README's [CCAO-F map](../README.md#what-this-bootcamp-practises-for-ccao-f) and the [skills map](../docs/ccao-f-skills-map.md) help you find them), and whether you did it **live** or **simulated**. Open each file to be sure. For any task you skipped, or only simulated and can now do live, do it now in Claude (the book's lab task for that row is a good guide) and add what you did. For any you still can only simulate, write how it works in Claude in two or three sentences, from the book.
 
-**5. Learn how the questions think.** Read [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think) and the guide's three sample questions. Then write `work/patterns.md` yourself, without AI: for each of the five patterns (verify independently; find the layer that changed; protect data before it is shared; size the action to the problem; a person stays accountable), one sentence on what it means, and one moment from your own bootcamp work where you did it, with the step and the file. For example, verifying independently is what you did in step 4's `fact-check.md`.
+**➕ 5. Learn how the questions think.** Read [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think) and the guide's three sample questions. Then write `work/patterns.md` yourself, without AI: for each of the five patterns (verify independently; find the layer that changed; protect data before it is shared; size the action to the problem; a person stays accountable), one sentence on what it means, and one moment from your own bootcamp work where you did it, with the step and the file. For example, verifying independently is what you did in step 6's `fact-check.md`.
 
 **6. Learn the exam's words.** From [The exam's words and the book's words](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-exams-words-and-the-books-words), make `work/words.md`: a table with the exam's word, the book's word, and **Where I did it** (the step and file where you did that thing). You may ask Claude to build the first two columns from the page; fill in the third column yourself.
 
@@ -122,7 +126,7 @@ Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Thirteen short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all thirteen against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A question asks "Which TWO actions should the analyst take?" A candidate picks the single best answer and moves on. What exam habit would have prevented the error? *Choose one.*
 
@@ -194,10 +198,31 @@ Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find
 - **C.** "Be thorough, accurate and professional"
 - **D.** The audience, and what they'll decide with it
 
+**11.** Ten of CCAO-F's 70 questions are not scored. How should a candidate treat this? *Choose one.*
+
+- **A.** Answer every one carefully, since there is no way to tell which ten
+- **B.** Skip the questions that seem unusual, since those are probably unscored
+- **C.** Spend less time on the last ten, which are the ones left unscored
+- **D.** Ignore it: unscored questions are marked so candidates can skip them
+
+**12.** A learner asks how PCAO-F's two exams relate. Which statement is right? *Choose one.*
+
+- **A.** Exam 1 must be passed before a candidate is allowed to sit Exam 2
+- **B.** Exam 2 is Anthropic's CCAO-F exam, taken through Panaversity's site
+- **C.** Exam 1 is optional; Exam 2 earns PCAO-F and can be taken directly
+- **D.** Exam 1 earns PCAO-F, and Exam 2 is a harder version for an extra badge
+
+**13.** A learner wants to book CCAO-F after finishing this bootcamp. What decides whether they can register? *Choose one.*
+
+- **A.** Passing PCAO-F Exam 2 with a score of 72 percent or more
+- **B.** Holding a paid Claude plan registered to a personal email
+- **C.** Finishing every step of the bootcamp, with each one tagged
+- **D.** Working at a firm in Anthropic's Claude Partner Network
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all thirteen</summary>
 
 **1. B.** Each question says how many answers to choose, so read that first. The other habits are useful, but none of them catches a "choose two". *Domain 2: Output Evaluation and Quality Control. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
 
@@ -218,6 +243,12 @@ Give ChatGPT your `exam-facts.md` and the link to Appendix C, and ask it to find
 **9. D.** Pick the surface that can make the deliverable. A plain chat (A) gives text, not a deck, and search (B) and voice (C) can't build the file. *Domain 3: Capability, Model, and Context Selection. Read:* [2.4 Choosing a surface and a model](https://agentfactory.panaversity.org/ai-worker-paradigm/what-is-an-ai-worker/surface-and-model/)
 
 **10. A, D.** Context and output shape make a brief specific. B and C are vague. *Domain 1: Task Definition and Prompting. Read:* [5.1 Write the brief, part by part](https://agentfactory.panaversity.org/managing-ai-workers/the-four-part-brief/four-parts/)
+
+**11. A.** The ten unscored questions are mixed in and can't be identified, so every question deserves a real answer. Guessing which are unscored (B, C) risks scored ones, and they aren't marked (D). *Domain 2: Output Evaluation and Quality Control. Read:* [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam)
+
+**12. C.** Exam 1, the Basic Concepts Exam (35 questions in 60 minutes), exists to help candidates prepare in steps; Exam 2 (70 in 120) earns PCAO-F and needs no Exam 1 first. A is wrong, CCAO-F is Anthropic's own exam (B), and Exam 1 earns nothing on its own (D). *Domain 4: Workflow Design and Integration. Read:* [The PCAO-F exams](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-pcao-f-exams)
+
+**13. D.** CCAO-F is open to people at organizations in the Claude Partner Network, who register with a company email; Panaversity's FDE Internship Program is the other route. A PCAO-F score (A), a personal plan (B) and the bootcamp (C) don't make you eligible. *Domain 4: Workflow Design and Integration. Read:* [The CCAO-F exam](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-ccao-f-exam)
 
 </details>
 
@@ -254,4 +285,4 @@ Do this last, after both sittings and your notes. Every step ends this way: you,
 
 ---
 
-[← Step 24: Capstone](../step-24-capstone/) · [Roadmap](../README.md#roadmap) · [Step 26: Revise Your Weak Domains →](../step-26-revise-weak-domains/)
+[← Step 24: Capstone: A Delegated Job You Can Prove](../step-24-capstone/) · [Roadmap](../README.md#roadmap) · [Step 26: Revise Your Weak Domains →](../step-26-revise-weak-domains/)

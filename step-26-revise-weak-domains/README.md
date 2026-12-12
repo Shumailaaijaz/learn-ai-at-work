@@ -8,9 +8,13 @@ The second exam-preparation step. Step 25 measured where you stand; this step ra
 
 > ⏱️ **About 9 to 12 hours.** Good places to pause: after instruction 2, after each skill in instruction 3, after instruction 5, and between the two parts of instruction 7. Spread this step over at least three days: step 27's next sitting must come at least three days after sitting 1.
 
+> ⭐ **Core path: about 4 to 6 hours.** On the [core path](../README.md#the-core-path-and-the-full-route), skip the optional ChatGPT part and the instructions marked ➕ (4, 5 and 7), and do everything else. Read [The map: the guide's 21 skills](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-map-the-guides-21-skills) first, and the step's other lessons when an instruction needs them. On the full route, do and read it all.
+
 > 🧭 **Your prompts in this step: On your own.** There are no prompts to copy. Each instruction gives the task and its checks; you write the prompt, run it and verify the result. Keep the prompts you wrote in `work/prompts.md`.
 
 > 🆓 **On the free route:** everything except parts of instruction 7 works on a free plan. Where your plan lacks a feature (a project, memory or a skill), mark that part *simulated* and explain how it works in Claude.
+
+> 🎯 **The AI skill in this step:** raising your weakest exam domains on purpose, skill by skill, and checking AI-written practice questions against the book.
 
 ## Learn first
 
@@ -79,9 +83,9 @@ Never copy a sample exam question into an AI chat. You work from book sections, 
 
 In `revision-plan.md`, write what you did for each skill and the Check yourself score before (from your step's `NOTES.md`) and after. If a score did not move, say what you will try next.
 
-**4. Explain it to a skeptic.** In a new chat, write a prompt that makes Claude a skeptical examiner: you explain one weak skill in your own words, and it asks you three hard follow-up questions, one at a time, without ever giving you the answer, then tells you which of your answers were weak and which book section to check. Do this for each skill in your plan. Save the questions and your answers in `work/explain-it.md`, and check every point it called weak against the book section yourself.
+**➕ 4. Explain it to a skeptic.** In a new chat, write a prompt that makes Claude a skeptical examiner: you explain one weak skill in your own words, and it asks you three hard follow-up questions, one at a time, without ever giving you the answer, then tells you which of your answers were weak and which book section to check. Do this for each skill in your plan. Save the questions and your answers in `work/explain-it.md`, and check every point it called weak against the book section yourself.
 
-**5. Write practice questions, then argue with the key.** Write a prompt that asks Claude for twelve scenario questions, six on each of your two weakest domains, in the style of the guide's sample questions: a short work scene in a company that is *not* Copperleaf, a question, four choices, and "choose one" or "choose two". Each question must test one skill from the map, name it, and hide its answer key at the end of the file. Save them as `work/practice-questions.md`.
+**➕ 5. Write practice questions, then argue with the key.** Write a prompt that asks Claude for twelve scenario questions, six on each of your two weakest domains, in the style of the guide's sample questions: a short work scene in a company that is *not* Copperleaf, a question, four choices, and "choose one" or "choose two". Each question must test one skill from the map, name it, and hide its answer key at the end of the file. Save them as `work/practice-questions.md`.
 
 Your prompt works if: every question names a real skill from the map; the wrong choices are tempting (each skips a check, trusts the wrong thing or goes too far), not silly; and no answer appears next to its question.
 
@@ -89,7 +93,7 @@ Answer all twelve on paper first, with a timer. Then open the key. Under each qu
 
 **6. Drill the pace.** Ask Claude, in a fresh chat, for twenty new scenario questions spread across all six domains in their exam weights, with the key hidden in a separate reply that you ask for only when you have finished. Answer all twenty in one go in 35 minutes, noting the time at every fifth question. In `work/pace-drill.md`, record your time for each block of five, your score, and which kind of question slowed you down. Check the key against the book as in instruction 5 before you count your score. If any block took more than 9 minutes, write one change you will make in step 27 (for example: read the question line before the scene, or flag and move on at two minutes).
 
-**7. Prove you can choose and configure Claude's features (everyone, about 2 to 3 hours).** Domains 3 and 5 test what you can do with Claude itself, not only what you know, so everyone does this, whatever their weakest domains.
+**➕ 7. Prove you can choose and configure Claude's features (everyone, about 2 to 3 hours).** Domains 3 and 5 test what you can do with Claude itself, not only what you know, so everyone does this, whatever their weakest domains.
 
 *Part A: choose the capability.* For each of these six jobs, choose how you would do it in Claude: in a project, with a skill, with research, through a connector, as an artifact, with code execution, with memory on or off, or in an incognito chat. Then **do it, live**, and in `work/feature-drill.md` write what you chose and why it beats two of the alternatives.
 
@@ -124,7 +128,7 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 
 ## Practice questions
 
-> 📝 **Practice in the CCAO-F 1.1 style.** Ten short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all ten against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
+> 📝 **Practice in the CCAO-F 1.1 style.** Twelve short work scenarios, written like the exam's: each says how many answers to choose. Answer on your own, without AI, in about two minutes each, then check all twelve against the answers at the end. They are practice written for this bootcamp, not the exam's own questions, and they aren't graded. If you miss one, read the section it names.
 
 **1.** A team's Claude answers drifted after a colleague replaced one knowledge file with an older copy. Instructions and skills are unchanged. Which fix is sized to the problem? *Choose one.*
 
@@ -196,10 +200,24 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 - **C.** Accept it, with a person reviewing the logged record for appeals
 - **D.** A person reviews and decides, and the case is recorded
 
+**11.** In most exam questions, one choice skips a check, one trusts the wrong thing and one goes too far. Which is usually right? *Choose one.*
+
+- **A.** The choice that does the most checks, whatever the size of the problem
+- **B.** The careful step that is sized to the problem in the scenario
+- **C.** The choice that hands the decision to the most senior person named
+- **D.** The quickest choice, since the exam rewards speed
+
+**12.** A learner missed four questions about data routes, spread across three chapters. How should they plan revision? *Choose one.*
+
+- **A.** Reread all three chapters in order, from the first page to the last
+- **B.** Redo the four missed questions until each answer is remembered
+- **C.** Group the misses by the guide's skill, revise, practise, retest
+- **D.** Move on to other domains, since four misses is a small number
+
 ### Answers
 
 <details>
-<summary>Open the answers only after you have answered all ten</summary>
+<summary>Open the answers only after you have answered all twelve</summary>
 
 **1. B.** Find the layer that changed and fix that one. The instructions (A) and the model (C) didn't change, and rebuilding (D) goes too far. *Domain 5: Configuration and Knowledge Management. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
 
@@ -220,6 +238,10 @@ Give ChatGPT the same prompt you wrote for instruction 5, for six questions on y
 **9. B.** Access follows the policy. An agreement (A) or a copy (C) shares without checking, and Claude's check (D) doesn't decide. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.4 Before it leaves: who signs, and who can open it](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/when-a-human-must-sign/)
 
 **10. D.** Decisions about people stay with people. Confidence (A), a second AI (B) and a record reviewed only for appeals (C) still leave the decision to the AI. *Domain 6: Responsible Use, Data Protection, and Governance. Read:* [10.1 Should it do this, and who does it affect?](https://agentfactory.panaversity.org/managing-ai-workers/governance-and-responsible-use/appropriate-use/)
+
+**11. B.** The right answer is the careful step sized to the problem. More checks than the case needs (A) goes too far, escalating everything (C) skips judgment, and speed (D) often skips a check. *Domain 2: Output Evaluation and Quality Control. Read:* [How the questions think](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#how-the-questions-think)
+
+**12. C.** Revise by skill, not by chapter: name the skill behind the misses, revise it, practise it in Claude, then test without help. Rereading (A) is slow and untargeted, memorizing answers (B) doesn't transfer, and ignoring a pattern (D) leaves the gap. *Domain 2: Output Evaluation and Quality Control. Read:* [The map: the guide's 21 skills](https://agentfactory.panaversity.org/appendices/exams/associate-foundations/overview/#the-map-the-guides-21-skills)
 
 </details>
 
